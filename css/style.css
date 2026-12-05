@@ -1,3 +1,12 @@
+/* ===== Шрифты ===== */
+@font-face {
+  font-family: 'Soledago';
+  src: url('../fonts/Soledago.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ===== Темы ===== */
 :root {
   --left-bg: #FAF9F6;
@@ -100,6 +109,8 @@ body {
   width: auto;
   display: block;
   flex-shrink: 0;
+  position: relative;
+  bottom: -1px; /* убирает субпиксельный шов под портретом на iOS */
 }
 
 /* ===== Подпись Soli Deo Gloria ===== */
